@@ -7,7 +7,7 @@ This project is aimed to facilitate automatic testing of the IBM Interact produc
 
 ## Executing Test
 
-First, Refer to _Defining the Unit Test_ if you haven't already done so.
+First, Refer to _Unit Test Definition_ if you haven't already done so.
 
 Once you have a Unit Test defined, you are now ready to execute your unit test. The command syntax is as follows:
 
@@ -20,3 +20,17 @@ For example, my unit test is defined in the file utest-2_01_01.xml. Executing th
 The full command with the required classpath is:
 
     java -cp ".\InteractUT.jar;.\log4j-1.2.16.jar;.\interact_client.jar" net.amberleaf.interact.InteractUT TEST utest-2_01_1
+
+# Configuration
+
+## Environment Settings
+All environment specific settings are defined within the InteractUT.properties file. This is located within the InteractUT.jar. Additionally, the log4j.properties file defines logging levels.
+
+_InteractUT.properties_
+
+The following properties are available:
+* _xml.sourceDir_ This is the source directory for all unit tests.
+* _interact.testurl_ This is the test url to be used when specifying the TEST environment in the command. It can be set to the test runtime or any other runtime within your environment
+* _interact.url_ This is the production url to be used when specifying the PROD environment in the command.
+
+## Unit Test Definition
