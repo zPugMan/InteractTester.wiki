@@ -34,3 +34,26 @@ The following properties are available:
 * _interact.url_ This is the production url to be used when specifying the PROD environment in the command.
 
 ## Unit Test Definition
+All unit tests are defined within XML files as part of a larger unit definition. The XML structure for the definition is as follows:
+
+`<?xml version="1.0" encoding="UTF-8"?>
+<unitDefinition>
+	<offerId></offerId>
+	<interactionChannel></interactionChannel>
+	<sessionId></sessionId>
+	<audienceName></audienceName>
+	<audience>
+		<param name="" type="" value="" /> 
+	</audience>
+	<description></description>
+	<tests>
+		<unitTest>
+			<interactionPoint></interactionPoint>
+			<params>
+				<param name="" type="" value="" /> 
+				<param name="UACIExecuteFlowchartByName" type="string" value="OfferSelection" />
+			</params>
+			<assertOffer>false</assertOffer>
+		</unitTest>
+	</tests>
+</unitDefinition>`
