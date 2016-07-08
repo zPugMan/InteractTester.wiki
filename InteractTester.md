@@ -57,3 +57,18 @@ All unit tests are defined within XML files as part of a larger unit definition.
 		</unitTest>
 	</tests>
     </unitDefinition>
+
+The elements are defined as follows:
+* _offerId_ This should be set to the Offer Name that is expected to be returned as part of this test. The validation will do a case-sensitive compare of this value. An offer match is determined by the retrieved offer name containing the value set as _offerId_.
+* _interactionChannel_ This is set to the appropriate Interaction Channel being tested within Interact.
+* _sessionId_ This is the session id to use for the test.
+* _audienceName_ This is the audience name to use for the test, which is also defined as part of the Interaction Channel.
+* _audienceName|param_ This child element(s) define the audience key used for the test. The value must exist in the underlying profile table defined for the audience in the Interaction Channel.
+* _description_ User friendly description of the test (optional)
+* _tests_ One or more unit tests to execute as part of the Unit Definition
+* _unitTest_ A specific unit test
+* _unitTest|interactionPoint_ The InteractionPoint to use for the specific unit test to validate an offer assigned to that Interaction Point.
+* _unitTest|params_ Parameters to supply for running the test, such as including key values as they correspond to the underlying profile table.
+* _assertOffer_ Values 'true' or 'false'. If True, asserts that the offer should be available. If false, asserts that the offer should not be available.
+
+As an example, the following defines a unit test from a prior run.
