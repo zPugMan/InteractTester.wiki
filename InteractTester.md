@@ -42,8 +42,7 @@ All unit tests are defined within XML files as part of a larger unit definition.
 	<interactionChannel></interactionChannel>
 	<sessionId></sessionId>
 	<audienceName></audienceName>
-
-`	<audience>
+	<audience>
 		<param name="" type="" value="" /> 
 	</audience>
 	<description></description>
@@ -57,4 +56,4 @@ All unit tests are defined within XML files as part of a larger unit definition.
 			<assertOffer>false</assertOffer>
 		</unitTest>
 	</tests>
-</unitDefinition>`
+    </unitDefinition>
