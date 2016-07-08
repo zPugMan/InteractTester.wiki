@@ -36,13 +36,14 @@ The following properties are available:
 ## Unit Test Definition
 All unit tests are defined within XML files as part of a larger unit definition. The XML structure for the definition is as follows:
 
-`<?xml version="1.0" encoding="UTF-8"?>`
-`<unitDefinition>`
-`	<offerId></offerId>`
-`	<interactionChannel></interactionChannel>`
-`	<sessionId></sessionId>`
-`	<audienceName></audienceName>
-	<audience>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <unitDefinition>
+        <offerId></offerId>
+	<interactionChannel></interactionChannel>
+	<sessionId></sessionId>
+	<audienceName></audienceName>
+
+`	<audience>
 		<param name="" type="" value="" /> 
 	</audience>
 	<description></description>
