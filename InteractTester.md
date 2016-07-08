@@ -71,6 +71,11 @@ The elements are defined as follows:
 * _unitTest|params_ Parameters to supply for running the test, such as including key values as they correspond to the underlying profile table.
 * _assertOffer_ Values 'true' or 'false'. If True, asserts that the offer should be available. If false, asserts that the offer should not be available.
 
+All `param` elements comprise of the following attributes:
+* _name_ This is the name of the attribute, which would correspond with the profile table's column name.
+* _type_ This is the datatype of the attribute, with possible values: string, numeric, date. Date values are expected to be in the format _MM/dd/yyyy_.
+* _value_ The desired value for the parameter.
+
 As an example, the following defines a unit test from a prior run.
 
     <?xml version="1.0" encoding="UTF-8"?>
