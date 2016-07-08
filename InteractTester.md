@@ -72,3 +72,42 @@ The elements are defined as follows:
 * _assertOffer_ Values 'true' or 'false'. If True, asserts that the offer should be available. If false, asserts that the offer should not be available.
 
 As an example, the following defines a unit test from a prior run.
+    <?xml version="1.0" encoding="UTF-8"?>
+    <unitDefinition>
+	<offerId>4175</offerId>
+	<interactionChannel>WebSite_PROD</interactionChannel>
+	<sessionId>1234</sessionId>
+	<audienceName>Customer</audienceName>
+	<audience>
+		<param name="CustomerId" type="numeric" value="-1" />
+	</audience>
+	<description>Offer 4175 validation<description>
+	<tests>
+		<unitTest>
+			<interactionPoint>Homepage</interactionPoint>
+			<description>Age less than 20 get offer</description>
+			<params>
+			  <param name="var_1_50" type="numeric" value="25" />
+			</params>
+			<assertOffer>true</assertOffer>
+		</unitTest>
+		<unitTest>
+			<interactionPoint>BannerGrid</interactionPoint>
+			<description>Age less than 20 get no offer</description>
+			<params>
+			  <param name="VAR_1_50" type="numeric" value="29" />
+			</params>
+			<assertOffer>false</assertOffer>
+		</unitTest>
+	</tests>
+    </unitDefinition>
+
+For this example above, the following is defined:
+1. We are confirming the presence/absence of offer whose name starts with 4175
+2. The Interact interaction channel called for this test is named 'Website_PROD'
+3. The audience used is named 'Customer'
+4. We are using the audience id -1, which for this environment is our anonymous user
+5. We are conducting two separate unit tests. 
+5.1 Unit test 1 asserts that an offer is returned with a name starting with '4175' for the 'Homepage' interaction point.
+5.2 Unit test 2 asserts that an offer is _not_ returned with a name starting with '4175' for the 'BannerGrid' interaction point.
+Also, for both tests, we are overriding the profile table's value for 'VAR_1_50' with our own supplied value. This allows the test to confirm membership to the appropriate segment without requiring the data to be staged.
