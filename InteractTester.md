@@ -29,9 +29,9 @@ All environment specific settings are defined within the InteractUT.properties f
 _InteractUT.properties_
 
 The following properties are available:
-* _xml.sourceDir_ This is the source directory for all unit tests.
-* _interact.testurl_ This is the test url to be used when specifying the TEST environment in the command. It can be set to the test runtime or any other runtime within your environment
-* _interact.url_ This is the production url to be used when specifying the PROD environment in the command.
+* `xml.sourceDir` This is the source directory for all unit tests.
+* `interact.testurl` This is the test url to be used when specifying the TEST environment in the command. It can be set to the test runtime or any other runtime within your environment
+* `interact.url` This is the production url to be used when specifying the PROD environment in the command.
 
 ## Unit Test Definition
 All unit tests are defined within XML files as part of a larger unit definition. The XML structure for the definition is as follows:
@@ -59,17 +59,17 @@ All unit tests are defined within XML files as part of a larger unit definition.
     </unitDefinition>
 
 The elements are defined as follows:
-* _offerId_ This should be set to the Offer Name that is expected to be returned as part of this test. The validation will do a case-sensitive compare of this value. An offer match is determined by the retrieved offer name containing the value set as _offerId_.
-* _interactionChannel_ This is set to the appropriate Interaction Channel being tested within Interact.
-* _sessionId_ This is the session id to use for the test.
-* _audienceName_ This is the audience name to use for the test, which is also defined as part of the Interaction Channel.
-* _audienceName|param_ This child element(s) define the audience key used for the test. The value must exist in the underlying profile table defined for the audience in the Interaction Channel.
-* _description_ User friendly description of the test (optional)
-* _tests_ One or more unit tests to execute as part of the Unit Definition
-* _unitTest_ A specific unit test
-* _unitTest|interactionPoint_ The InteractionPoint to use for the specific unit test to validate an offer assigned to that Interaction Point.
-* _unitTest|params_ Parameters to supply for running the test, such as including key values as they correspond to the underlying profile table.
-* _assertOffer_ Values 'true' or 'false'. If True, asserts that the offer should be available. If false, asserts that the offer should not be available.
+* `offerId` This should be set to the Offer Name that is expected to be returned as part of this test. The validation will do a case-sensitive compare of this value. An offer match is determined by the retrieved offer name containing the value set as `offerId`.
+* `interactionChannel` This is set to the appropriate Interaction Channel being tested within Interact.
+* `sessionId` This is the session id to use for the test.
+* `audienceName` This is the audience name to use for the test, which is also defined as part of the Interaction Channel.
+* `audienceName|param` This child element(s) define the audience key used for the test. The value must exist in the underlying profile table defined for the audience in the Interaction Channel.
+* `description` User friendly description of the test (optional)
+* `tests` One or more unit tests to execute as part of the Unit Definition
+* `unitTest` A specific unit test
+* `unitTest|interactionPoint` The InteractionPoint to use for the specific unit test to validate an offer assigned to that Interaction Point.
+* `unitTest|params` Parameters to supply for running the test, such as including key values as they correspond to the underlying profile table.
+* `assertOffer` Values 'true' or 'false'. If True, asserts that the offer should be available. If false, asserts that the offer should not be available.
 
 All `param` elements comprise of the following attributes:
 * _name_ This is the name of the attribute, which would correspond with the profile table's column name.
