@@ -72,6 +72,7 @@ The elements are defined as follows:
 * _assertOffer_ Values 'true' or 'false'. If True, asserts that the offer should be available. If false, asserts that the offer should not be available.
 
 As an example, the following defines a unit test from a prior run.
+
     <?xml version="1.0" encoding="UTF-8"?>
     <unitDefinition>
 	<offerId>4175</offerId>
