@@ -72,9 +72,9 @@ The elements are defined as follows:
 * `assertOffer` Values 'true' or 'false'. If True, asserts that the offer should be available. If false, asserts that the offer should not be available.
 
 All `param` elements comprise of the following attributes:
-* _name_ This is the name of the attribute, which would correspond with the profile table's column name.
-* _type_ This is the datatype of the attribute, with possible values: string, numeric, date. Date values are expected to be in the format _MM/dd/yyyy_.
-* _value_ The desired value for the parameter.
+* `name` This is the name of the attribute, which would correspond with the profile table's column name.
+* `type` This is the datatype of the attribute, with possible values: string, numeric, date. Date values are expected to be in the format _MM/dd/yyyy_.
+* `value` The desired value for the parameter.
 
 As an example, the following defines a unit test from a prior run.
 
